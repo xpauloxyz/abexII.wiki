@@ -6,4 +6,4 @@
 ## Cidade Online
 <br>
 
-## Equipe (engenheiro e desenvolvedores):
+## Equipe (engenheiro e desenvolvedores): José Henrique
