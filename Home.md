@@ -6,4 +6,9 @@
 ## Cidade Online
 <br>
 
-## Equipe (engenheiro e desenvolvedores): José Henrique
+## Equipe (engenheiro e desenvolvedores): 
+José Henrique
+Paulo Henrique
+Bruno Henrique
+Joâo Chagas
+Felipe Sehn
