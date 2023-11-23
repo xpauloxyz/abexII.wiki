@@ -8,8 +8,8 @@
 
 ## Equipe (engenheiro e desenvolvedores): 
 
-José Henrique
-Paulo Henrique
-Bruno Henrique
-João Chagas
-Felipe Sehn
+* José Henrique
+* Paulo Henrique
+* Bruno Henrique
+* João Chagas
+* Felipe Sehn
